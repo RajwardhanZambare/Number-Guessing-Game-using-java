@@ -47,7 +47,7 @@ public class Main{
                     exit = true;
                     break;
             }
-            if(exit == true){
+            if(exit==true){
                 break;
             }
         }
